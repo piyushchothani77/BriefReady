@@ -300,8 +300,6 @@ npm run build
 
 ## Screenshots
 
-> Add screenshots of the live application here before final hackathon submission.
-
 - **Landing Page:** `<!-- ![Landing Page](docs/screenshots/landing.png) -->`
 - **Dashboard Overview:** `<!-- ![Dashboard](docs/screenshots/dashboard.png) -->`
 - **Analysis Workspace (Requirements, Risks & Questions):** `<!-- ![Analysis Workspace](docs/screenshots/analysis.png) -->`
